@@ -15,7 +15,7 @@ pub fn main() {
   let assert Ok(tokens) = lexer.run(math, lexer())
   let assert Ok(result) = chomp.run(tokens, expression())
 
-  io.debug(result)
+  echo result
   //=> 17.0
 }
 
